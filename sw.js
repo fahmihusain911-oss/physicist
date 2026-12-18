@@ -2,14 +2,14 @@
  * Setiap kali kamu mengubah file situs (HTML/CSS/JS), naikkan angka versi
  * di bawah ini (v1 -> v2 -> v3 ...) supaya pengunjung dapat versi terbaru.
  */
-const VERSION = 'v3';
+const VERSION = 'v4';
 const CACHE = `physicist-${VERSION}`;
 
 // Semua path RELATIF, supaya jalan di GitHub Pages (https://user.github.io/nama-repo/)
 const PRECACHE = [
   './',
   'index.html',
-  'physicist-mark.jpg',
+  'physicist-mark.png',
   'manifest.json',
   'icon-192.png',
   'icon-512.png',

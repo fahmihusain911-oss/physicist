@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#102b46">
+<meta name="theme-color" content="#e3b04b">
 <meta name="description" content="Physicist — tempat menyimpan materi fisika dalam PDF, dikelompokkan per bidang.">
 <title>Physicist — Perpustakaan Materi Fisika</title>
 <link rel="manifest" href="manifest.json">
@@ -15,8 +15,8 @@
 :root{--ink:#0f2a43;--teal:#147477;--paper:#f3f6f9;--line:#e0e7ee;--muted:#6a7b8c;--serif:'Newsreader',Georgia,serif;--sans:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans)}button,input,select{font:inherit;color:inherit}
 .wrap{width:min(1160px,calc(100% - 40px));margin:auto}
-.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.top .wrap{height:68px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:15px}.brand img{width:38px;height:38px;border-radius:10px;object-fit:cover}.brand small{display:block;font-weight:600;font-size:11px;color:var(--muted);margin-top:2px}
+.top{background:#e3b04b;border-bottom:1px solid #c99a38;position:sticky;top:0;z-index:5}.top .wrap{height:76px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:15px}.brand img{height:54px;width:auto;display:block;object-fit:contain}.brand small{display:block;font-weight:600;font-size:11px;color:#4a3708;margin-top:2px}.top .btn{background:var(--ink);border-color:var(--ink);color:#fff}.top .btn:hover{border-color:#fff}
 .btn{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 15px;font-size:13px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}.btn:hover{border-color:#b9c7d4}.btn.solid{background:var(--ink);border-color:var(--ink);color:#fff}.btn.light{background:#fff;border-color:#fff;color:var(--ink)}
 .hero{margin-top:26px;border-radius:24px;padding:46px 48px 40px;background:linear-gradient(118deg,#0f2a43 0%,#173f5e 55%,#126b70 100%);color:#fff;position:relative;overflow:hidden}
 .hero:before,.hero:after{content:"";position:absolute;border:1px solid #ffffff2e;border-radius:50%;right:-60px;top:-90px;width:380px;height:380px}.hero:after{width:250px;height:250px;right:5px;top:-25px}
@@ -40,14 +40,14 @@
 .foot{margin:40px 0 30px;font-size:11px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-size:13px;max-width:90vw;box-shadow:0 10px 30px #0f2a4340;display:none;z-index:9}
 :focus-visible{outline:2px solid var(--teal);outline-offset:2px}
-@media(max-width:600px){.wrap{width:calc(100% - 28px)}.hero{padding:30px 22px;border-radius:18px}.hero .phi{font-size:80px;right:30px}.brand small{display:none}.grid{grid-template-columns:1fr 1fr;gap:11px}.cover{height:96px}.cover i{font-size:38px}.cbody{padding:12px}.ttl{font-size:15px}.add{min-height:200px}}
+@media(max-width:600px){.wrap{width:calc(100% - 28px)}.top .wrap{height:68px}.brand img{height:46px}.hero{padding:30px 22px;border-radius:18px}.hero .phi{font-size:80px;right:30px}.brand small{display:none}.grid{grid-template-columns:1fr 1fr;gap:11px}.cover{height:96px}.cover i{font-size:38px}.cbody{padding:12px}.ttl{font-size:15px}.add{min-height:200px}}
 @media(max-width:400px){.grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <div class="brand"><img src="physicist-mark.jpg" alt=""><span>Physicist<small>Perpustakaan materi fisika</small></span></div>
+  <div class="brand"><img src="physicist-mark.png" alt="Logo Physicist"><span>Physicist<small>Perpustakaan materi fisika</small></span></div>
   <a class="btn" href="https://claude.ai/new" target="_blank" rel="noopener">Tanya Claude</a>
 </div></header>
 <main class="wrap" id="main">

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b46">
+  <meta name="description" content="Physicist — perpustakaan digital untuk buku, jurnal, paper, dan referensi ilmu fisika dengan asisten AI.">
+  <title>Physicist — Explore the world of physics</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Physicist">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><img class="brand-logo" src="physicist-mark.jpg" alt=""><span><b>PHYSICIST</b><small>PHYSICS KNOWLEDGE SPACE</small></span></a>
+      <nav class="desktop-nav"><a class="active" href="index.html">Home</a><a href="library.html">Knowledge Library</a><a href="#about">About</a></nav>
+      <a class="btn btn-outline nav-cta" href="library.html">Explore library <span>↗</span></a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow">✦ SCIENTIFIC KNOWLEDGE, MADE CLEARER</div>
+        <h1>Explore physics.<br><span>Understand deeper.</span></h1>
+        <p>A digital home for physics books, scientific journals, research papers, and learning references — with AI tools to help you read, translate, and understand them.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="library.html">Explore library <span>→</span></a>
+          <a class="btn btn-glass" href="#about">Discover the platform</a>
+        </div>
+      </div>
+      <div class="hero-orbit" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core">Φ</div></div>
+    </section>
+
+    <section class="feature-strip">
+      <article class="feature"><div class="feature-icon">▤</div><div><h3>Books & references</h3><p>Explore textbooks and learning resources.</p></div></article>
+      <article class="feature"><div class="feature-icon">文</div><div><h3>AI translation</h3><p>Make scientific texts easier to read.</p></div></article>
+      <article class="feature"><div class="feature-icon">✧</div><div><h3>AI study assistant</h3><p>Understand concepts across your readings.</p></div></article>
+    </section>
+
+    <section class="section" id="fields">
+      <div class="section-heading"><div><div class="eyebrow dark">BROWSE BY DISCIPLINE</div><h2>Explore physics fields</h2></div><a class="text-link" href="library.html">All resources →</a></div>
+      <div class="category-grid" id="home-categories"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading"><div><div class="eyebrow dark">START EXPLORING</div><h2>Featured resources</h2><p class="section-subtitle">Demonstration entries for the first development phase.</p></div><a class="text-link" href="library.html">View library →</a></div>
+      <div class="journal-grid" id="featured-journals"></div>
+    </section>
+
+    <section class="about-panel" id="about">
+      <div><div class="eyebrow dark">BUILT FOR CURIOUS MINDS</div><h2>Research should be easier to understand.</h2><p>Physicist is a public knowledge space for anyone studying physics, from foundational textbooks to current research literature.</p></div>
+      <a class="btn btn-primary" href="library.html">Browse library →</a>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><b>Physicist</b><span>Explore. Learn. Understand.</span><span>Public science learning platform · Development 0.1</span></div></footer>
+  <script src="data.js"></script><script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js').catch(function (e) { console.warn('SW gagal:', e); });
+      });
+    }
+  </script>
+</body>
+</html>
